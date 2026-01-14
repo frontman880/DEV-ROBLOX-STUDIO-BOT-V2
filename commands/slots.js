@@ -9,7 +9,7 @@ function randomSymbol() {
 module.exports = {
   async execute(message, rawBet) {
     const user = getUser(message.author.id);
-    if (!user || user.balance <= 0) return message.reply('Bạn không có xu để chơi. Hãy kiếm xu bằng lệnh `daica daily` hoặc nhờ admin cấp.');
+    if (!user || user.balance <= 0) return message.reply('Bạn không có xu để chơi. Hãy kiếm xu bằng lệnh `daica daily`');
 
     // support `all` keyword
     let bet;
